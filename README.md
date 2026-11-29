@@ -1,1 +1,1 @@
-# partail-snt
+# portail-snt
