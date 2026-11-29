@@ -1,0 +1,35 @@
+{
+  "document": "Supports pédagogiques",
+  "annee": 2025,
+  "evenement": "Bowl Rippers — Marseille",
+  "participants": [
+    {
+      "rang": 1,
+      "nom": "Lucas Martin",
+      "date_naissance": "22/09/2007",
+      "ville_declaree": "Montpellier",
+      "identifiant": "SK2501"
+    },
+    {
+      "rang": 2,
+      "nom": "Lina Fabre",
+      "date_naissance": "03/03/2008",
+      "ville_declaree": "Béziers",
+      "identifiant": "SK2502"
+    },
+    {
+      "rang": 3,
+      "nom": "Lucas Martin",
+      "date_naissance": "14/06/2008",
+      "ville_declaree": "Paris",
+      "identifiant": "SK2503"
+    },
+    {
+      "rang": 4,
+      "nom": "Malo Garcia",
+      "date_naissance": "27/11/2008",
+      "ville_declaree": "Nîmes",
+      "identifiant": "SK2504"
+    }
+  ]
+}

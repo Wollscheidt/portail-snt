@@ -1,0 +1,42 @@
+{
+  "document": "Supports pédagogiques",
+  "annee": 2023,
+  "evenement": "Bowl Rippers — Marseille",
+  "participants": [
+    {
+      "rang": 1,
+      "identifiant": "SK084",
+      "nom": "Lucas Martin",
+      "date_naissance": "22/09/2008",
+      "ville_declaree": "Toulouse"
+    },
+    {
+      "rang": 2,
+      "identifiant": "SK127",
+      "nom": "Lucas Martin",
+      "date_naissance": "22/09/2008",
+      "ville_declaree": "Montpellier"
+    },
+    {
+      "rang": 3,
+      "identifiant": "SK193",
+      "nom": "Nathan Bernard",
+      "date_naissance": "22/09/2008",
+      "ville_declaree": "Nîmes"
+    },
+    {
+      "rang": 4,
+      "identifiant": "SK215",
+      "nom": "Enzo Petit",
+      "date_naissance": "14/05/2008",
+      "ville_declaree": "Béziers"
+    },
+    {
+      "rang": 5,
+      "identifiant": "SK241",
+      "nom": "Hugo Laurent",
+      "date_naissance": "17/11/2008",
+      "ville_declaree": "Bordeaux"
+    }
+  ]
+}

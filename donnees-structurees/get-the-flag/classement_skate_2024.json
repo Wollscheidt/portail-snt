@@ -1,0 +1,35 @@
+{
+  "document": "Supports pédagogiques",
+  "annee": 2024,
+  "evenement": "Bowl Rippers — Marseille",
+  "participants": [
+    {
+      "rang": 1,
+      "nom": "Adam Roux",
+      "date_naissance": "11/01/2007",
+      "ville_declaree": "Sète",
+      "identifiant": "SK2401"
+    },
+    {
+      "rang": 2,
+      "nom": "Lucas Martin",
+      "date_naissance": "04/04/2007",
+      "ville_declaree": "Nîmes",
+      "identifiant": "SK2402"
+    },
+    {
+      "rang": 3,
+      "nom": "Sarah Lopez",
+      "date_naissance": "29/05/2008",
+      "ville_declaree": "Montpellier",
+      "identifiant": "SK2403"
+    },
+    {
+      "rang": 4,
+      "nom": "Théo Vidal",
+      "date_naissance": "10/12/2007",
+      "ville_declaree": "Avignon",
+      "identifiant": "SK2404"
+    }
+  ]
+}
