@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les données structurées • SNT</title>
+
+<style>
+:root {
+    --ink: #1a3048;
+    --muted: #65778b;
+    --teal: #088f86;
+    --line: #dbe6f0;
+    --bg: #f5f8fc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 system-ui, Segoe UI, sans-serif;
+}
+
+.wrap {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px;
+}
+
+.hero {
+    background: linear-gradient(110deg, #123453, #176080);
+    color: white;
+}
+
+.hero .wrap {
+    padding: 42px 20px;
+}
+
+.hero a {
+    color: #c5f5f0;
+}
+
+h1 {
+    font-size: clamp(28px, 4vw, 44px);
+    margin: 6px 0;
+}
+
+h2 {
+    font-size: 26px;
+}
+
+h3 {
+    font-size: 25px;
+    margin: 0;
+}
+
+.panel {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 25px #18375508;
+}
+
+.activity-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.activity-icon {
+    background: #e0f3f5;
+    border-radius: 14px;
+    padding: 15px;
+    font-size: 35px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.tag {
+    font-size: 13px;
+    border-radius: 20px;
+    background: #dff7f1;
+    color: #086e62;
+    padding: 5px 12px;
+    font-weight: 700;
+}
+
+.btn {
+    display: inline-block;
+    background: #116f8a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background .2s;
+}
+
+.btn:hover {
+    background: #088f86;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .panel { padding: 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="wrap">
+        <a href="../">← Accueil SNT</a>
+        <p style="opacity:.8">SNT • Seconde</p>
+        <h1>Les données structurées et leur traitement</h1>
+        <p>Comprendre, organiser, exploiter et protéger les données numériques.</p>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <h2>Activités interactives</h2>
+
+    <article class="panel">
+
+        <div class="activity-header">
+            <div class="activity-icon">🚩</div>
+            <div>
+                <h3>Get the Flag</h3>
+                <span class="muted">
+                    Enquête numérique • 40 minutes
+                </span>
+            </div>
+        </div>
+
+        <p>
+            Mène une enquête numérique pour découvrir
+            l'identité de Shadow34. Analyse les métadonnées,
+            explore des fichiers JSON et CSV et recoupe
+            les informations.
+        </p>
+
+        <div class="tags">
+            <span class="tag">Métadonnées</span>
+            <span class="tag">Données personnelles</span>
+            <span class="tag">JSON</span>
+            <span class="tag">CSV</span>
+        </div>
+
+        <a class="btn" href="get-the-flag/">
+            Lancer l'enquête →
+        </a>
+
+    </article>
+
+</main>
+
+<footer>
+    M. Wollscheidt Philippe • Lycée Pompidou • SNT Seconde
+</footer>
+
+</body>
+</html>
